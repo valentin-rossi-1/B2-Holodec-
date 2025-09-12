@@ -1,4 +1,3 @@
-# B2-Holodec-
 # Projet Holodeck USS Enterprise-D
 
 ## Architecture réseau déployée
